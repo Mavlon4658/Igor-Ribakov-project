@@ -1,0 +1,37 @@
+.header {
+    padding: 62rem 0 37rem;
+
+    @include media(850) {
+        display: none;
+    }
+
+    &.header-policy {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+    }
+
+    &-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &-navs {
+        display: flex;
+        align-items: flex-start;
+        gap: 62rem;
+
+        a {
+            font-size: 16rem;
+            line-height: 100%;
+            color: #111;
+
+            &.active {
+                padding: 0 28rem 14rem;
+                border-bottom: 1rem solid #FF7133;
+            }
+        }
+    }
+}

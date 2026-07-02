@@ -1,0 +1,217 @@
+@import './normalize',
+        './global';
+
+body {
+    background: #fff;
+    color: #000;
+    font-family: $font-inter;
+    font-weight: 400;
+}
+
+button, input, textarea, li, div {
+    font-family: $font-inter;
+    font-weight: 400;
+}
+
+html {
+    font-size: 1px;
+
+    @media (max-width: 1850px) {
+        font-size: 0.95px;
+    }
+    
+    @media (max-width: 1780px) {
+        font-size: 0.9px;
+    }
+    
+    @media (max-width: 1680px) {
+        font-size: 0.85px;
+    }
+    
+    @media (max-width: 1580px) {
+        font-size: 0.8px;
+    }
+    
+    @media (max-width: 1480px) {
+        font-size: 0.75px;
+    }
+    
+    @media (max-width: 1380px) {
+        font-size: 0.7px;
+    }
+    
+    @media (max-width: 1330px) {
+        font-size: 0.65px;
+    }
+    
+    @media (max-width: 1240px) {
+        font-size: 0.6px;
+    }
+    
+    @media (max-width: 1140px) {
+        font-size: 0.55px;
+    }
+    
+    @media (max-width: 1030px) {
+        font-size: 0.5px;
+    }
+    
+    @media (max-width: 930px) {
+        font-size: 0.45px;
+    }
+    
+    @media (max-width: 850px) {
+        font-size: 1px;
+    }
+}
+
+.container {
+    max-width: 1680rem;
+    width: calc(100% - 40rem);
+    margin: 0 auto;
+}
+
+.form {
+    &-inp {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        
+        input {
+            padding: 0 18rem;
+            background: rgba(24, 23, 28, 0.64);
+            border-radius: 100rem;
+            font-family: $font-onest;
+            font-weight: 200;
+            font-size: 20rem;
+            color: #fff;
+            height: 60rem;
+            width: 100%;
+
+            &::placeholder {
+                color: #fff;
+            }
+        }
+    }
+
+    &-checkbox {
+        max-width: 724rem;
+        display: flex;
+        align-items: center;
+        gap: 10rem;
+
+        @include media(850) {
+            align-items: flex-start;
+        }
+
+        &__icon {
+            width: 28rem;
+            height: 28rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+            border-radius: 6rem;
+            border: 0.35rem solid rgba(0, 0, 0, 0.5);
+            flex-shrink: 0;
+
+            input {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                opacity: 0;
+                z-index: 2;
+                cursor: pointer;
+            }
+
+            svg {
+                width: 24rem;
+                display: none;
+            }
+
+            input:checked ~ svg {
+                display: block;
+            }
+        }
+
+        &__text {
+            font-weight: 300;
+            font-size: 16rem;
+            color: rgba(0, 0, 0, 0.5);
+
+            @include media(850) {
+                font-size: 12rem;
+            }
+
+            a {
+                font-weight: 700;
+                text-decoration: underline;
+                text-decoration-skip-ink: none;
+                display: inline;
+            }
+        }
+    }
+}
+
+.btn {
+    &-main {
+        background: #ff7133;
+        height: 60rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 100rem;
+        font-family: $font-onest;
+        font-weight: 700;
+        font-size: 22rem;
+        line-height: 91%;
+        text-transform: uppercase;
+        text-align: center;
+        color: #fff;
+        padding: 0 43rem;
+
+        @include media(850) {
+            font-size: 18rem;
+            padding: 0 24rem;
+        }
+    }
+}
+
+.sec {
+    &-subtitle {
+        font-style: italic;
+        font-weight: 300;
+        font-size: 20rem;
+        letter-spacing: -0.03em;
+        text-transform: uppercase;
+        color: #acacac;
+
+        @include media(850) {
+            font-size: 14rem;
+        }
+    }
+
+    &-title {
+        font-family: $font-onest;
+        font-weight: 500;
+        font-size: 67rem;
+        line-height: 113%;
+        letter-spacing: -0.03em;
+        text-transform: uppercase;
+        color: #18171c;
+        
+        @include media(850) {
+            font-size: 28rem;
+        }
+
+        span {
+            color: #ff7133;
+            display: inline;
+        }
+    }
+}
+
+@import './layout/index';

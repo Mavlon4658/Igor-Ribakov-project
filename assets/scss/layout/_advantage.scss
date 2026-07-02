@@ -1,0 +1,124 @@
+.advantage {
+    padding-top: 80rem;
+
+    @include media(850) {
+        padding: 60rem 0 40rem;
+    }
+
+    &-container {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 128rem;
+    }
+
+    &-content {
+        width: 646rem;
+        height: 536rem;
+        flex-shrink: 0;
+        display: flex;
+        overflow: hidden;
+
+        @include media(850) {
+            display: none;
+        }
+
+        .card {
+            &-1 {
+                transform: translateY(89rem);
+                width: 337rem;
+                position: relative;
+
+                button {
+                    width: 103.34rem;
+                    height: 103.34rem;
+                    border-radius: 50%;
+                    position: absolute;
+                    top: 290rem;
+                    left: 50%;
+                    transform: translateX(-50%);
+                }
+            }
+
+            &-2 {
+                margin-left: -76rem;
+                width: 379rem;
+                position: relative;
+                z-index: 2;
+
+                button {
+                    width: 117.17rem;
+                    height: 117.17rem;
+                    border-radius: 50%;
+                    position: absolute;
+                    top: 329rem;
+                    left: 50%;
+                    transform: translateX(-50%);
+
+                    img {
+                        width: 100%;
+                    }
+                }
+            }
+        }
+    }
+
+    &-text {
+        width: 100%;
+        padding-top: 30rem;
+
+        h2 {
+            font-family: $font-onest;
+            font-weight: 400;
+            font-size: 46rem;
+            text-transform: uppercase;
+            color: #18171c;
+            margin-bottom: 52rem;
+
+            @include media(850) {
+                font-size: 26rem;
+                margin-bottom: 24rem;
+            }
+        }
+
+        ul {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 48rem 36rem;
+
+            @include media(850) {
+                grid-template-columns: repeat(1, 1fr);
+                gap: 24rem;
+            }
+        }
+
+        li {
+            display: flex;
+            align-items: center;
+            gap: 20rem;
+
+            @include media(850) {
+                gap: 16rem;
+            }
+        }
+
+        img {
+            width: 50rem;
+            flex-shrink: 0;
+
+            @include media(850) {
+                width: 40rem;
+            }
+        }
+
+        p {
+            font-weight: 400;
+            font-size: 24rem;
+            color: #585858;
+
+            @include media(850) {
+                font-size: 18rem;
+            }
+        }
+    }
+}

@@ -1,0 +1,105 @@
+.policy {
+    padding: 171rem 0 203rem;
+    position: relative;
+
+    @include media(850) {
+        padding: 80rem 0;
+    }
+
+    &-title {
+        font-family: $font-roboto;
+        font-weight: 900;
+        font-size: 60rem;
+        text-transform: uppercase;
+        text-align: center;
+        color: #FF7133;
+
+        @include media(850) {
+            text-align: left;
+            font-size: 24rem;
+        }
+    }
+
+    &-head {
+        margin-bottom: 48rem;
+        display: flex;
+        flex-direction: column;
+        gap: 16rem;
+        margin-bottom: 48rem;
+
+        p {
+            font-weight: 400;
+            font-size: 26rem;
+            color: #fff;
+            max-width: 875rem;
+            width: 100%;
+
+            @include media(850) {
+                font-size: 18rem;
+            }
+        }
+    }
+
+    &-content {
+        display: flex;
+        flex-direction: column;
+        gap: 32rem;
+        max-width: 1044rem;
+        margin: 0 auto;
+
+        &__item {
+            h3 {
+                display: flex;
+                align-items: center;
+                font-family: $font-roboto;
+                font-weight: 500;
+                font-size: 32rem;
+                color: rgba(17, 17, 17, 0.8);
+                gap: 24rem;
+                margin-bottom: 16rem;
+
+                @include media(850) {
+                    font-size: 20rem;
+                    gap: 16rem;
+                }
+
+                .number {
+                    border-radius: 131rem;
+                    width: 42rem;
+                    height: 42rem;
+                    background: #FF7133;
+                    font-weight: 700;
+                    font-size: 28rem;
+                    color: #fff;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-shrink: 0;
+
+                    @include media(850) {
+                        width: 36rem;
+                        height: 36rem;
+                        font-size: 22rem;
+                    }
+                }
+            }
+
+            .text {
+                display: flex;
+                flex-direction: column;
+                gap: 20rem;
+            }
+
+            p, li {
+                font-family: $font-gilroy;
+                font-weight: 300;
+                font-size: 22rem;
+                color: rgba(17, 17, 17, 0.8);
+
+                @include media(850) {
+                    font-size: 16rem;
+                }
+            }
+        }
+    }
+}

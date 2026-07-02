@@ -1,0 +1,167 @@
+.author {
+    padding: 140rem 0 114rem;
+
+    @include media(850) {
+        padding: 60rem 0;
+    }
+
+    &-container {
+        position: relative;
+        z-index: 1;
+    }
+
+    &-text {
+        max-width: 804rem;
+        width: 100%;
+
+        @include media(850) {
+            max-width: 100%;
+        }
+    }
+
+    .sec-title {
+        margin: 16rem 0 60rem;
+
+        @include media(850) {
+            margin: 12rem 0 24rem;
+        }
+    }
+
+    .description {
+        font-weight: 200;
+        font-size: 36rem;
+        letter-spacing: -0.06em;
+        color: #111;
+        margin-bottom: 40rem;
+
+        @include media(850) {
+            font-size: 20rem;
+            margin-bottom: 24rem;
+        }
+
+        b {
+            font-weight: 500;
+        }
+    }
+
+    h3 {
+        font-weight: 500;
+        font-size: 36rem;
+        letter-spacing: -0.06em;
+        color: #111;
+        margin-bottom: 24rem;
+
+        @include media(850) {
+            font-size: 24rem;
+        }
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 24rem;
+        margin-bottom: 60rem;
+
+        @include media(850) {
+            margin-bottom: 24rem;
+        }
+    }
+
+    li {
+        display: flex;
+        flex-direction: column;
+        gap: 18rem;
+    }
+
+    h4 {
+        font-weight: 400;
+        font-size: 24rem;
+        letter-spacing: -0.06em;
+        color: #111;
+
+        @include media(850) {
+            font-size: 18rem;
+        }
+    }
+
+    p {
+        font-weight: 200;
+        font-size: 24rem;
+        letter-spacing: -0.06em;
+        color: #111;
+
+        @include media(850) {
+            font-size: 18rem;
+        }
+    }
+
+    .btn-main {
+        height: 72rem;
+        padding: 0 24rem;
+
+        @include media(850) {
+            height: 60rem;
+        }
+
+        @include media(450) {
+            width: 100%;
+        }
+    }
+
+    .card {
+        &-1 {
+            position: absolute;
+            bottom: 275.22rem;
+            right: 295.69rem;
+            width: 507rem;
+            height: 603rem;
+            padding: 21rem 20rem;
+            border: 1.65rem solid #FF7133;
+            border-radius: 43.37rem;
+            background: #fff;
+
+            @include media(850) {
+                display: none;
+            }
+
+            img {
+                border: 1.65rem solid #FF7133;
+                border-radius: 43.36rem;
+            }
+        }
+        
+        &-2 {
+            position: absolute;
+            bottom: 53rem;
+            right: -85rem;
+            width: 515rem;
+            height: 610rem;
+            padding: 22rem 20rem;
+
+            @include media(850) {
+                display: none;
+            }
+            
+            img {
+                border: 1.65rem solid #FF7133;
+                border-radius: 43.36rem;
+            }
+        }
+        
+        &-icon {
+            position: absolute;
+            bottom: 53rem;
+            right: -85rem;
+            width: 515rem;
+            height: 610rem;
+            padding: 22rem 20rem;
+            z-index: -1;
+            border: 1.65rem solid #FF7133;
+            border-radius: 43.37rem;
+
+            @include media(850) {
+                display: none;
+            }
+        }
+    }
+}

@@ -1,0 +1,133 @@
+.footer {
+    background: #FF7133;
+    padding: 40rem 0;
+    position: relative;
+
+    &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 3rem;
+        width: 100%;
+        background: linear-gradient(to right, #F5F5F5, #8F8F8F);
+    }
+
+    &-logo {
+        width: 339.25rem;
+        text-align: right;
+
+        @include media(850) {
+            max-width: 350rem;
+            width: 100%;
+        }
+
+        img {
+            width: 284rem;
+        }
+    }
+
+    &-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+
+        @include media(850) {
+            flex-direction: column;
+            align-items: center;
+            gap: 32rem;
+        }
+
+        &__item {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 32rem;
+
+            @include media(850) {
+                align-items: center;
+            }
+
+            &:nth-child(3) {
+                width: 448rem;
+
+                @include media(850) {
+                    width: auto;
+                }
+            }
+
+            h3 {
+                font-weight: 700;
+                font-size: 22rem;
+                line-height: 100%;
+                color: #fff;
+
+                @include media(850) {
+                    text-align: center;
+                }
+            }
+
+            ul {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 32rem;
+
+                @include media(850) {
+                    align-items: center;
+                    text-align: center;
+                }
+            }
+
+            a {
+                font-size: 16rem;
+                line-height: 100%;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                gap: 12rem;
+                text-transform: uppercase;
+
+                img {
+                    width: 24rem;
+                }
+
+                span {
+                    @include media(850) {
+                        max-width: 260rem;
+                    }
+                }
+            }
+        }
+    }
+
+    &-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32rem;
+        margin-top: 32rem;
+
+        @include media(850) {
+            margin-top: 32rem;
+        }
+
+        .text {
+            font-weight: 300;
+            font-size: 20rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        p {
+            font-weight: 400;
+            font-size: 22rem;
+            text-align: center;
+            color: #fff;
+
+            @include media(850) {
+                display: none;
+            }
+        }
+    }
+}
